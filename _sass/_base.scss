@@ -229,7 +229,28 @@ ul.task-list input[type="checkbox"] {
   font-weight: 600;
 }
 
+.profile-group + .profile-group {
+  margin-top: 3rem;
+}
+
+.profile-group .profile-caption {
+  margin: 0.5rem 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+@media (max-width: 575.98px) {
+  .profile-group .profile {
+    margin-inline: 0;
+  }
+}
+
 @media (min-width: 576px) {
+  .profile-group .profile {
+    width: max(30%, 15rem);
+  }
+
   .profile {
     width: 30%;
 

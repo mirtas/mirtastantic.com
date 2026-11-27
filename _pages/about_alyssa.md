@@ -1,3 +1,1 @@
-Research Assistant
-
-Alyssa is a second-year BSc Psychology student specialising in Developmental and Developmental Disorders. She is interested in children's development and hopes to explore a career in research and developmental psychology.
+Alyssa is a second-year BSc Psychology student with a focus on developmental psychology and developmental disorders. She is interested in how children develop and hopes to pursue research in developmental psychology.
