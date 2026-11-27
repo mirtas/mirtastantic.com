@@ -218,6 +218,17 @@ ul.task-list input[type="checkbox"] {
   margin-right: 1rem;
 }
 
+.profile-placeholder {
+  display: grid;
+  aspect-ratio: 4 / 5;
+  place-items: center;
+  border-radius: 0.25rem;
+  background: color-mix(in srgb, var(--global-theme-color) 12%, white);
+  color: var(--global-theme-color);
+  font-size: 2rem;
+  font-weight: 600;
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 30%;
