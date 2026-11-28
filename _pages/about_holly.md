@@ -1,3 +1,1 @@
-Research Assistant
-
-Holly is a second-year BSc Psychology student. Her interests include cognitive neuroscience research on memory and consciousness, and brain-computer interfaces. She hopes to apply her academic interests to neurotechnology and prosthetics.
+Holly is a second-year BSc Psychology student. She is interested in the neuroscience of memory and consciousness, as well as brain-computer interfaces. She hopes to apply these interests to neurotechnology and prosthetics.
