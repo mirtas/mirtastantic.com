@@ -13,7 +13,7 @@ profile:
 social: false
 nav: true
 ---
-Welcome to our lab!
+### Welcome to our lab!
 
 Our group's broad aim is to understand the wide individual differences in various aspects of human vision, particularly focusing on high levels of visual processing of objects and faces.
 
