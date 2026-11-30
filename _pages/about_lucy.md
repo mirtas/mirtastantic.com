@@ -1,1 +1,1 @@
-Lucy worked on a project investigating optimal conditions for human face learning and memory,  specifically focusing on how presentation during learning influences individual differences in outcomes. She now works with Mila Mileva.
+Lucy worked on a project investigating optimal conditions for human face learning and memory, specifically focusing on how presentation during learning influences individual differences in outcomes. She is now a PhD student with Mila Mileva.
