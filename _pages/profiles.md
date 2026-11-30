@@ -57,7 +57,7 @@ profile_groups:
         content: about_lucy.md
         image_circular: false
         name: Lucy Wilson
-        role: PhD student
+        role: RA
       - align: right
         image: pic_gaia.jpeg
         content: about_gaia.md
@@ -87,7 +87,7 @@ profile_groups:
         content: about_ren.md
         image_circular: false
         name: Ren Palmers
-        role: PhD student
+        role: Final project student
       - align: left
         image: pic_emily.jpeg
         content: about_emily.md
