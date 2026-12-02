@@ -50,6 +50,12 @@ profile_groups:
         image_circular: false
         name: Edona Shimaj
         role: RA
+      - align: right
+        image: pic_jessica.jpg
+        content: about_jessica.md
+        image_circular: false
+        name: Jessica Schmitt
+        role: RA
   - title: Alumni
     profiles:
       - align: left
